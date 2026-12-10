@@ -6,19 +6,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // 1. Data Layanan & Harga Berbeda untuk Masing-Masing Pekerja
     const menuHarga = {
-        "Senior Barber (Andi)": [
-            "Regular Haircut - Rp45.000",
-            "Low / Mid / High Fade - Rp60.000",
-            "Premium Haircut + Hair Wash + Styling - Rp75.000",
-            "Beard Trim & Hot Towel - Rp40.000"
+        "Capster 1 (ALFA)": [
+            "DEWASA - Rp 25.000",
+            "ANAK-ANAK - RP 20.000",
+            "HOME SERVICE - RP 35.000"
+            
         ],
-        "Junior Barber (Rizky)": [
-            "Regular Haircut - Rp30.000",
-            "Low Fade - Rp40.000",
-            "Mid Fade - Rp45.000",
-            "High Fade - Rp50.000",
-            "Hair Styling - Rp25.000",
-            "Beard Trim - Rp30.000"
+        "Capster 2 (ALDI)": [
+            "DEWASA - Rp 20.000",
+            "ANAK-ANAK - RP 15.000"
         ]
     };
 
