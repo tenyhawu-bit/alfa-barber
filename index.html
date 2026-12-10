@@ -57,7 +57,7 @@
         .hero-section {
             min-height: 100vh;
             background: linear-gradient(rgba(15, 15, 15, 0.78), rgba(15, 15, 15, 0.9)),
-                        url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600') center/cover no-repeat;
+                        url('images/barber.jpeg') center/cover no-repeat;
         }
 
         /* Service Cards */
@@ -74,9 +74,15 @@
         }
 
         /* Gallery Image Hover */
+        .gallery-wrapper {
+            aspect-ratio: 3 / 4;
+        }
+
         .gallery-img {
-            height: 320px;
+            width: 100%;
+            height: 100%;
             object-fit: cover;
+            object-position: center top;
             transition: transform 0.4s ease;
         }
 
@@ -96,8 +102,9 @@
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top border-bottom border-secondary border-opacity-25 py-3" style="backdrop-filter: blur(10px); background-color: rgba(10,10,10,0.85);">
     <div class="container">
-        <a class="navbar-brand fs-3 fw-bold" href="#home">
-            ALFA FADE<span class="text-gold"> STUDIO.</span>
+        <a class="navbar-brand fs-3 fw-bold d-flex align-items-center gap-2" href="#home">
+            <img src="images/logo.jpeg" alt="Logo Alfa Fade Studio" width="40" height="40" class="rounded-circle object-fit-cover border border-warning">
+            <span>ALFA FADE<span class="text-gold"> STUDIO.</span></span>
         </a>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
@@ -125,13 +132,15 @@
                     <i class="bi bi-scissors me-2"></i>Welcome to Alfa Fade Studio
                 </p>
                 <h1 class="display-2 fw-bold text-white mb-3">
-                    LOOK SHARP.<br>FEEL CONFIDENT.
+                    NO RUSH.<br>PURE QUALITY.
                 </h1>
                 <p class="lead text-secondary mb-4">
-                    Potongan terbaik untuk penampilan yang lebih percaya diri bersama kapster profesional kami.
+                    Fokus Kami Adalah Kualitas Di Setiap Potongan, Kami Hadir Bukan Untuk Orang Yang Terburu Buru.
                 </p>
                 <div class="d-flex flex-wrap justify-content-center gap-3">
-        
+                    <a href="#booking" class="btn btn-gold btn-lg px-5 py-3 rounded-1">
+                        <i class="bi bi-calendar-check me-2"></i>BOOK NOW
+                    </a>
                     <a href="#services" class="btn btn-outline-light btn-lg px-4 py-3 rounded-1">LIHAT LAYANAN</a>
                 </div>
             </div>
@@ -145,9 +154,9 @@
         <div class="row justify-content-center text-center">
             <div class="col-lg-7">
                 <p class="text-gold fw-bold small text-uppercase mb-1">About Us</p>
-                <h2 class="display-5 fw-bold mb-4">MORE THAN JUST A HAIRCUT</h2>
+                <h2 class="display-5 fw-bold mb-4">JADWAL PASTI,<br>TANPA MENUNGGU</h2>
                 <p class="text-secondary fs-5 lh-lg">
-                    ALFABARBER merupakan barber shop modern yang memberikan pelayanan potong rambut profesional dengan gaya terkini. Kami percaya bahwa setiap orang memiliki gaya tersendiri, dan tugas kami adalah menyempurnakannya.
+                   Karena setiap potongan fade membutuhkan ketelitian dan waktu sekitar 1 jam agar hasilnya rapi maksimal, ALFA FADE STUDIO menggunakan sistem booking. Dengan reservasi terlebih dahulu, Anda bisa datang sesuai jam yang disepakati tanpa harus antre panjang.
                 </p>
             </div>
         </div>
@@ -169,12 +178,15 @@
                     <div class="card-body d-flex flex-column justify-content-between">
                         <div>
                             <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h3 class="h4 mb-0 text-white">Regular Haircut</h3>
+                                <h3 class="h4 mb-0 text-white">Dewasa</h3>
                                 <i class="bi bi-scissors text-gold fs-4"></i>
                             </div>
-                            <p class="text-secondary">Potongan rambut klasik dan rapi sesuai bentuk wajah.</p>
+                            <p class="text-secondary">Semua Jenis Potongan Rambut.</p>
                         </div>
-                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp30.000</h4>
+                        <div>
+                            <h4 class="text-gold fw-bold mt-3 mb-1">Rp 20K - Rp 25K</h4>
+                            <p class="text-secondary fst-italic mb-0" style="font-size: 0.75rem;">* Harga Tergantung Kapster Yang Di Booking.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -185,12 +197,15 @@
                     <div class="card-body d-flex flex-column justify-content-between">
                         <div>
                             <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h3 class="h4 mb-0 text-white">Low Fade</h3>
-                                <i class="bi bi-stars text-gold fs-4"></i>
+                                <h3 class="h4 mb-0 text-white">Anak - Anak</h3>
+                                <i class="bi bi-scissors text-gold fs-4"></i>
                             </div>
-                            <p class="text-secondary">Potongan fade modern dengan gradasi halus di bagian bawah.</p>
+                            <p class="text-secondary">Semua Jenis Potongan Rambut.</p>
                         </div>
-                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp40.000</h4>
+                        <div>
+                            <h4 class="text-gold fw-bold mt-3 mb-1">Rp 15K - Rp 20K</h4>
+                            <p class="text-secondary fst-italic mb-0" style="font-size: 0.75rem;">* Harga Tergantung Kapster Yang Di Booking.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -201,60 +216,15 @@
                     <div class="card-body d-flex flex-column justify-content-between">
                         <div>
                             <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h3 class="h4 mb-0 text-white">Mid Fade</h3>
-                                <i class="bi bi-lightning-charge text-gold fs-4"></i>
+                                <h3 class="h4 mb-0 text-white">Home Service</h3>
+                                <i class="bi bi-scissors text-gold fs-4"></i>
                             </div>
-                            <p class="text-secondary">Gaya rambut modern dan keren dengan gradasi tengah.</p>
+                            <p class="text-secondary">Semua Jenis Potongan Rambut.</p>
                         </div>
-                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp45.000</h4>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Service 4 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card service-card h-100 p-4 rounded-3">
-                    <div class="card-body d-flex flex-column justify-content-between">
                         <div>
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h3 class="h4 mb-0 text-white">High Fade</h3>
-                                <i class="bi bi-fire text-gold fs-4"></i>
-                            </div>
-                            <p class="text-secondary">Potongan fade tinggi dengan karakter tegas dan maskulin.</p>
+                            <h4 class="text-gold fw-bold mt-3 mb-1">Rp 35K</h4>
+                            <p class="text-secondary fst-italic mb-0" style="font-size: 0.75rem;">* Harga Tergantung Jarak Tempuh.</p>
                         </div>
-                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp50.000</h4>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Service 5 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card service-card h-100 p-4 rounded-3">
-                    <div class="card-body d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h3 class="h4 mb-0 text-white">Hair Styling</h3>
-                                <i class="bi bi-droplet-half text-gold fs-4"></i>
-                            </div>
-                            <p class="text-secondary">Cuci rambut dan penataan profesional menggunakan pomade premium.</p>
-                        </div>
-                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp25.000</h4>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Service 6 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card service-card h-100 p-4 rounded-3">
-                    <div class="card-body d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h3 class="h4 mb-0 text-white">Beard Trim</h3>
-                                <i class="bi bi-person-badge text-gold fs-4"></i>
-                            </div>
-                            <p class="text-secondary">Perawatan, pencukuran, dan perapian jenggot serta kumis.</p>
-                        </div>
-                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp30.000</h4>
                     </div>
                 </div>
             </div>
@@ -279,17 +249,19 @@
         <div class="row g-4">
             <div class="col-md-4">
                 <div class="gallery-wrapper overflow-hidden rounded-3 border border-secondary border-opacity-25">
-                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600" class="w-100 gallery-img" alt="Barber shop">
+                    <img src="images/ayan.jpeg" class="gallery-img" alt="Barber shop">
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="gallery-wrapper overflow-hidden rounded-3 border border-secondary border-opacity-25">
-                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600" class="w-100 gallery-img" alt="Haircut">
+                    <img src="images/aker(1).jpeg" class="gallery-img" alt="Haircut">
                 </div>
             </div>
+
             <div class="col-md-4">
                 <div class="gallery-wrapper overflow-hidden rounded-3 border border-secondary border-opacity-25">
-                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600" class="w-100 gallery-img" alt="Barber styling">
+                    <img src="images/dimas.jpeg" class="gallery-img" alt="Barber styling">
                 </div>
             </div>
         </div>
@@ -360,14 +332,23 @@
 <!-- FOOTER -->
 <footer class="py-5 bg-black text-center border-top border-secondary border-opacity-25">
     <div class="container">
-        <h2 class="fw-bold mb-1">ALFA<span class="text-gold">BARBER.</span></h2>
+        <h2 class="fw-bold mb-1">ALFA FADE<span class="text-gold"> STUDIO.</span></h2>
         <p class="text-secondary small mb-3">Premium Barber Shop</p>
         <div class="d-flex justify-content-center gap-3 mb-3">
-            <a href="#" class="text-secondary fs-5"><i class="bi bi-instagram"></i></a>
-            <a href="#" class="text-secondary fs-5"><i class="bi bi-whatsapp"></i></a>
-            <a href="#" class="text-secondary fs-5"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.instagram.com/alfa.fadestudio/" target="_blank" rel="noopener noreferrer" class="text-secondary fs-5" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://wa.me/6289684363072?text=Halo%20*ALFABARBER*%2C%20saya%20ingin%20bertanya%20informasi%20layanan." target="_blank" rel="noopener noreferrer" class="text-secondary fs-5" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://www.tiktok.com/@alfa_fade_studio" target="_blank" rel="noopener noreferrer" class="text-secondary fs-5" aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="text-secondary fs-5" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+            </a>
         </div>
-        <p class="text-secondary small mb-0">© 2026 ALFABARBER. All Rights Reserved.</p>
+        <p class="text-secondary small mb-0">© 2026 ALFA FADE STUDIO. All Rights Reserved.</p>
     </div>
 </footer>
 
