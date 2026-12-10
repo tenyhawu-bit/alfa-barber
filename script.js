@@ -73,14 +73,14 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
         // Format nomor WhatsApp admin ke standar internasional (62...)
-        let adminWhatsApp = "085215937509".replace(/\D/g, "");
+        let adminWhatsApp = "089684363072".replace(/\D/g, "");
         if (adminWhatsApp.startsWith("0")) {
             adminWhatsApp = "62" + adminWhatsApp.slice(1);
         }
 
         // Susun pesan otomatis untuk WhatsApp
         const message =
-            `Halo *ALFABARBER Barbershop*, saya ingin melakukan reservasi:%0A%0A` +
+            `Halo *ALFA FADE STUDIO.*, saya ingin melakukan reservasi:%0A%0A` +
             `👤 *Nama:* ${name}%0A` +
             `📱 *No. WA:* ${phone}%0A` +
             `💈 *Kapster:* ${barber}%0A` +
