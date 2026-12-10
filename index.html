@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFABARBER | Premium Barber Shop</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        :root {
+            --gold: #d4af37;
+            --gold-hover: #b5952f;
+            --dark-bg: #0f0f0f;
+            --card-bg: #181818;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--dark-bg);
+            color: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .text-gold {
+            color: var(--gold) !important;
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: #000;
+            font-weight: 700;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--gold-hover);
+            color: #000;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            min-height: 100vh;
+            background: linear-gradient(rgba(15, 15, 15, 0.78), rgba(15, 15, 15, 0.9)), 
+                        url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600') center/cover no-repeat;
+        }
+
+        /* Service Cards */
+        .service-card {
+            background-color: var(--card-bg);
+            border: 1px solid #2a2a2a;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.1);
+        }
+
+        /* Gallery Image Hover */
+        .gallery-img {
+            height: 320px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-wrapper:hover .gallery-img {
+            transform: scale(1.05);
+        }
+
+        /* Form Inputs */
+        .form-control:focus, .form-select:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black/90 fixed-top border-bottom border-secondary border-opacity-25 py-3" style="backdrop-filter: blur(10px); background-color: rgba(10,10,10,0.85);">
+    <div class="container">
+        <a class="navbar-brand fs-3 fw-bold" href="#home">
+            ALFA<span class="text-gold">BARBER.</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto gap-lg-3 text-uppercase small fw-semibold">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item">
+                    <a class="btn btn-gold btn-sm px-4 py-2 ms-lg-2 mt-2 mt-lg-0 rounded-1" href="#booking">Book Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center text-center" id="home">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <p class="text-gold fw-bold text-uppercase tracking-widest mb-2">
+                    <i class="bi bi-scissors me-2"></i>Welcome to Blackcut Barbershop
+                </p>
+                <h1 class="display-2 fw-bold text-white mb-3">
+                    LOOK SHARP.<br>FEEL CONFIDENT.
+                </h1>
+                <p class="lead text-secondary mb-4">
+                    Potongan terbaik untuk penampilan yang lebih percaya diri bersama kapster profesional kami.
+                </p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#booking" class="btn btn-gold btn-lg px-5 py-3 rounded-1">BOOK NOW</a>
+                    <a href="#services" class="btn btn-outline-light btn-lg px-4 py-3 rounded-1">LIHAT LAYANAN</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="py-5 my-4" id="about">
+    <div class="container py-4">
+        <div class="row justify-content-center text-center">
+            <div class="col-lg-7">
+                <p class="text-gold fw-bold small text-uppercase mb-1">About Us</p>
+                <h2 class="display-5 fw-bold mb-4">MORE THAN JUST A HAIRCUT</h2>
+                <p class="text-secondary fs-5 lh-lg">
+                    BLACKCUT merupakan barber shop modern yang memberikan pelayanan potong rambut profesional dengan gaya terkini. Kami percaya bahwa setiap orang memiliki gaya tersendiri, dan tugas kami adalah menyempurnakannya.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="py-5 bg-black bg-opacity-50" id="services">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <p class="text-gold fw-bold small text-uppercase mb-1">Our Services</p>
+            <h2 class="display-5 fw-bold">OUR PREMIUM SERVICES</h2>
+        </div>
+
+        <div class="row g-4">
+            <!-- Service 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card service-card h-100 p-4 rounded-3">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h4 mb-0 text-white">Regular Haircut</h3>
+                                <i class="bi bi-scissors text-gold fs-4"></i>
+                            </div>
+                            <p class="text-secondary">Potongan rambut klasik dan rapi sesuai bentuk wajah.</p>
+                        </div>
+                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp30.000</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card service-card h-100 p-4 rounded-3">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h4 mb-0 text-white">Low Fade</h3>
+                                <i class="bi bi-stars text-gold fs-4"></i>
+                            </div>
+                            <p class="text-secondary">Potongan fade modern dengan gradasi halus di bagian bawah.</p>
+                        </div>
+                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp40.000</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card service-card h-100 p-4 rounded-3">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h4 mb-0 text-white">Mid Fade</h3>
+                                <i class="bi bi-lightning-charge text-gold fs-4"></i>
+                            </div>
+                            <p class="text-secondary">Gaya rambut modern dan keren dengan gradasi tengah.</p>
+                        </div>
+                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp45.000</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card service-card h-100 p-4 rounded-3">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h4 mb-0 text-white">High Fade</h3>
+                                <i class="bi bi-fire text-gold fs-4"></i>
+                            </div>
+                            <p class="text-secondary">Potongan fade tinggi dengan karakter tegas dan maskulin.</p>
+                        </div>
+                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp50.000</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card service-card h-100 p-4 rounded-3">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h4 mb-0 text-white">Hair Styling</h3>
+                                <i class="bi bi-droplet-half text-gold fs-4"></i>
+                            </div>
+                            <p class="text-secondary">Cuci rambut dan penataan profesional menggunakan pomade premium.</p>
+                        </div>
+                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp25.000</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card service-card h-100 p-4 rounded-3">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h4 mb-0 text-white">Beard Trim</h3>
+                                <i class="bi bi-person-badge text-gold fs-4"></i>
+                            </div>
+                            <p class="text-secondary">Perawatan, pencukuran, dan perapian jenggot serta kumis.</p>
+                        </div>
+                        <h4 class="text-gold fw-bold mt-3 mb-0">Rp30.000</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="py-5" id="gallery">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <p class="text-gold fw-bold small text-uppercase mb-1">Our Gallery</p>
+            <h2 class="display-5 fw-bold">OUR BARBER STYLE</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="gallery-wrapper overflow-hidden rounded-3 border border-secondary border-opacity-25">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600" class="w-100 gallery-img" alt="Barber shop">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-wrapper overflow-hidden rounded-3 border border-secondary border-opacity-25">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600" class="w-100 gallery-img" alt="Haircut">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-wrapper overflow-hidden rounded-3 border border-secondary border-opacity-25">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600" class="w-100 gallery-img" alt="Barber styling">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section class="py-5 bg-black bg-opacity-50" id="booking">
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="card service-card p-4 p-md-5 rounded-4">
+                    <div class="text-center mb-4">
+                        <p class="text-gold fw-bold small text-uppercase mb-1">Reservation</p>
+                        <h2 class="h2 fw-bold">BOOK YOUR APPOINTMENT</h2>
+                    </div>
+
+                    <form id="bookingForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label text-secondary small">Nama Lengkap</label>
+                            <input type="text" class="form-control bg-dark border-secondary text-white py-2" id="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="phone" class="form-label text-secondary small">Nomor WhatsApp</label>
+                            <input type="tel" class="form-control bg-dark border-secondary text-white py-2" id="phone" placeholder="Contoh: 08123456789" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="service" class="form-label text-secondary small">Pilih Layanan</label>
+                            <select class="form-select bg-dark border-secondary text-white py-2" id="service" required>
+                                <option value="" selected disabled>-- Pilih Layanan --</option>
+                                <option>Regular Haircut - Rp30.000</option>
+                                <option>Low Fade - Rp40.000</option>
+                                <option>Mid Fade - Rp45.000</option>
+                                <option>High Fade - Rp50.000</option>
+                                <option>Hair Styling - Rp25.000</option>
+                                <option>Beard Trim - Rp30.000</option>
+                            </select>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label for="date" class="form-label text-secondary small">Tanggal</label>
+                                <input type="date" class="form-control bg-dark border-secondary text-white py-2" id="date" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="time" class="form-label text-secondary small">Jam Kedatangan</label>
+                                <input type="time" class="form-control bg-dark border-secondary text-white py-2" id="time" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold w-100 py-3 rounded-1 fs-6">
+                            <i class="bi bi-calendar-check me-2"></i>BOOK NOW
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-5 bg-black text-center border-top border-secondary border-opacity-25">
+    <div class="container">
+        <h2 class="fw-bold mb-1">ALFA<span class="text-gold">BARBER.</span></h2>
+        <p class="text-secondary small mb-3">Premium Barber Shop</p>
+        <div class="d-flex justify-content-center gap-3 mb-3">
+            <a href="#" class="text-secondary fs-5"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-secondary fs-5"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="text-secondary fs-5"><i class="bi bi-tiktok"></i></a>
+        </div>
+        <p class="text-secondary small mb-0">© 2026 ALFABARBER. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- Bootstrap 5.3 JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
