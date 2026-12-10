@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ALFABARBER | Premium Barber Shop</title>
-    
+
     <!-- Bootstrap 5.3 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 
@@ -56,7 +56,7 @@
         /* Hero Section */
         .hero-section {
             min-height: 100vh;
-            background: linear-gradient(rgba(15, 15, 15, 0.78), rgba(15, 15, 15, 0.9)), 
+            background: linear-gradient(rgba(15, 15, 15, 0.78), rgba(15, 15, 15, 0.9)),
                         url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600') center/cover no-repeat;
         }
 
@@ -94,10 +94,10 @@
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-black/90 fixed-top border-bottom border-secondary border-opacity-25 py-3" style="backdrop-filter: blur(10px); background-color: rgba(10,10,10,0.85);">
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top border-bottom border-secondary border-opacity-25 py-3" style="backdrop-filter: blur(10px); background-color: rgba(10,10,10,0.85);">
     <div class="container">
         <a class="navbar-brand fs-3 fw-bold" href="#home">
-            ALFA<span class="text-gold">BARBER.</span>
+            ALFA FADE<span class="text-gold"> STUDIO.</span>
         </a>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
@@ -121,8 +121,8 @@
     <div class="container py-5">
         <div class="row justify-content-center">
             <div class="col-lg-8">
-                <p class="text-gold fw-bold text-uppercase tracking-widest mb-2">
-                    <i class="bi bi-scissors me-2"></i>Welcome to Blackcut Barbershop
+                <p class="text-gold fw-bold text-uppercase mb-2">
+                    <i class="bi bi-scissors me-2"></i>Welcome to Alfa Fade Studio
                 </p>
                 <h1 class="display-2 fw-bold text-white mb-3">
                     LOOK SHARP.<br>FEEL CONFIDENT.
@@ -130,8 +130,8 @@
                 <p class="lead text-secondary mb-4">
                     Potongan terbaik untuk penampilan yang lebih percaya diri bersama kapster profesional kami.
                 </p>
-                <div class="d-flex justify-content-center gap-3">
-                    <a href="#booking" class="btn btn-gold btn-lg px-5 py-3 rounded-1">BOOK NOW</a>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+        
                     <a href="#services" class="btn btn-outline-light btn-lg px-4 py-3 rounded-1">LIHAT LAYANAN</a>
                 </div>
             </div>
@@ -147,7 +147,7 @@
                 <p class="text-gold fw-bold small text-uppercase mb-1">About Us</p>
                 <h2 class="display-5 fw-bold mb-4">MORE THAN JUST A HAIRCUT</h2>
                 <p class="text-secondary fs-5 lh-lg">
-                    BLACKCUT merupakan barber shop modern yang memberikan pelayanan potong rambut profesional dengan gaya terkini. Kami percaya bahwa setiap orang memiliki gaya tersendiri, dan tugas kami adalah menyempurnakannya.
+                    ALFABARBER merupakan barber shop modern yang memberikan pelayanan potong rambut profesional dengan gaya terkini. Kami percaya bahwa setiap orang memiliki gaya tersendiri, dan tugas kami adalah menyempurnakannya.
                 </p>
             </div>
         </div>
@@ -259,6 +259,12 @@
                 </div>
             </div>
         </div>
+
+        <div class="text-center mt-5">
+            <a href="#booking" class="btn btn-gold btn-lg px-5 py-3 rounded-1">
+                <i class="bi bi-calendar-check me-2"></i>BOOK NOW
+            </a>
+        </div>
     </div>
 </section>
 
@@ -312,16 +318,21 @@
                             <input type="tel" class="form-control bg-dark border-secondary text-white py-2" id="phone" placeholder="Contoh: 08123456789" required>
                         </div>
 
+                        <!-- Pilihan Kapster / Pekerja -->
                         <div class="mb-3">
-                            <label for="service" class="form-label text-secondary small">Pilih Layanan</label>
-                            <select class="form-select bg-dark border-secondary text-white py-2" id="service" required>
-                                <option value="" selected disabled>-- Pilih Layanan --</option>
-                                <option>Regular Haircut - Rp30.000</option>
-                                <option>Low Fade - Rp40.000</option>
-                                <option>Mid Fade - Rp45.000</option>
-                                <option>High Fade - Rp50.000</option>
-                                <option>Hair Styling - Rp25.000</option>
-                                <option>Beard Trim - Rp30.000</option>
+                            <label for="barber" class="form-label text-secondary small">Pilih Kapster / Barber</label>
+                            <select class="form-select bg-dark border-secondary text-white py-2" id="barber" required>
+                                <option value="" selected disabled>-- Pilih Kapster --</option>
+                                <option value="Senior Barber (Andi)">Senior Barber - Andi</option>
+                                <option value="Junior Barber (Rizky)">Junior Barber - Rizky</option>
+                            </select>
+                        </div>
+
+                        <!-- Pilihan Layanan (Otomatis berubah sesuai Kapster) -->
+                        <div class="mb-3">
+                            <label for="service" class="form-label text-secondary small">Pilih Layanan & Harga</label>
+                            <select class="form-select bg-dark border-secondary text-white py-2" id="service" required disabled>
+                                <option value="" selected disabled>-- Pilih Kapster Terlebih Dahulu --</option>
                             </select>
                         </div>
 
