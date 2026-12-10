@@ -6,13 +6,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // 1. Data Layanan & Harga Berbeda untuk Masing-Masing Pekerja
     const menuHarga = {
-        "Senior Barber (Andi)": [
+        "CAPSTER1 (ALFA)": [
             "Dewasa - Rp25.000",
             "Anak Anak - Rp20.000",
             "Home Service"
             
         ],
-        "Junior Barber (Rizky)": [
+        "CAPSTER2 (ALDI)": [
             "Dewasa - Rp20.000",
             "Anak Anak - Rp15.000"
         ]
